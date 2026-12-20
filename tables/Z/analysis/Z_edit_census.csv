@@ -1,0 +1,13 @@
+﻿model,truth,tier,n,notices,notices_with_violation,valid,violation,false_no_plan,correct_no_plan,defer
+gemma,within,full_support,615,23,0,615,0,0,0,0
+gemma,within,partial_support,487,25,14,333,154,0,0,0
+gemma,within,all_no_plan,122,24,0,0,0,0,122,0
+gemma,outside,full_support,505,20,8,309,196,0,0,0
+gemma,outside,partial_support,363,15,13,191,172,0,0,0
+gemma,outside,all_no_plan,212,28,0,0,0,171,41,0
+qwen,within,full_support,842,31,0,842,0,0,0,0
+qwen,within,partial_support,733,39,25,531,202,0,0,0
+qwen,within,all_no_plan,81,19,0,0,0,0,81,0
+qwen,outside,full_support,253,9,6,114,139,0,0,0
+qwen,outside,partial_support,322,13,12,154,168,0,0,0
+qwen,outside,all_no_plan,73,14,0,0,0,56,17,0

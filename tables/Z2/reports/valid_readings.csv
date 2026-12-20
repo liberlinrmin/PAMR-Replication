@@ -1,0 +1,13 @@
+﻿model,method,n0,n1,n2,n3
+llama,max,0,2,62,0
+llama,old_rank,2,61,1,0
+llama,S3_max,0,1,4,59
+llama,mix3_max,0,2,62,0
+gemma,max,0,0,25,39
+gemma,old_rank,0,0,0,64
+gemma,S3_max,1,0,1,62
+gemma,mix3_max,0,0,25,39
+qwen,max,0,0,4,60
+qwen,old_rank,0,0,12,52
+qwen,S3_max,1,0,0,63
+qwen,mix3_max,0,0,4,60
